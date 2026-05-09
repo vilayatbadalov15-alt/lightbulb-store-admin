@@ -1,16 +1,27 @@
-# React + Vite
+# 🛡️ Lightbulb Store Admin Panel
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Панель управления для администраторов интернет-магазина. Позволяет управлять товарами и заказами через защищённый API.
 
-Currently, two official plugins are available:
+## 🛠 Стек технологий
+- **React 18** + **Vite**
+- **React Router DOM** (маршрутизация)
+- **Context API** (управление аутентификацией и токеном)
+- **Fetch API** (HTTP-запросы с автоматической подстановкой JWT)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Функционал
+- 🔐 Вход по логину/паролю с получением JWT
+-  Управление товарами (создание, редактирование, удаление)
+- 📋 Просмотр заказов и изменение их статусов
+- 🛡️ Защита маршрутов и запросов (токен в заголовках)
+- 🚪 Выход из системы с очисткой сессии
 
-## React Compiler
+##  Запуск
+```bash
+npm install
+npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Приложение откроется на http://localhost:5173 (или 5174).
+Данные для входа: admin / 123
+🔗 Ссылки
+Backend: https://github.com/vilayatbadalov15-alt/lightbulb-store
+Frontend: https://github.com/vilayatbadalov15-alt/lightbulb-store-frontend
